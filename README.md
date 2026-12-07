@@ -42,3 +42,21 @@ for installing all programs and to configure zsh shell
 
 ## NOTE !!! 
 if something is not working check 'to_install' file and ensure every thing were isnstalled correctly
+
+## VS Code
+
+Settings live in the `vscode` package (Code - OSS on Arch).
+
+Linux:
+
+```
+stow -t ~ vscode
+xargs -n1 code --install-extension < vscode/extensions.txt
+```
+
+Windows (PowerShell, official VS Code):
+
+```
+Copy-Item "vscode\.config\Code - OSS\User\settings.json" "$env:APPDATA\Code\User\settings.json"
+Get-Content vscode\extensions.txt | ForEach-Object { code --install-extension $_ }
+```

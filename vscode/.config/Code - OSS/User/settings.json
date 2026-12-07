@@ -1,0 +1,16 @@
+{
+    "claudeCode.preferredLocation": "panel",
+
+    // Cursor-like layout
+    "workbench.activityBar.location": "top",
+    "window.titleBarStyle": "custom",
+    "window.commandCenter": true,
+    "workbench.layoutControl.enabled": true,
+    "workbench.navigationControl.enabled": true,
+    "workbench.iconTheme": "material-icon-theme",
+    "workbench.colorTheme": "Tokyo Night Storm",
+    "window.zoomLevel": 1,
+    "window.menuBarVisibility": "compact",
+    "chat.disableAIFeatures": true,
+    "workbench.secondarySideBar.defaultVisibility": "hidden"
+}
